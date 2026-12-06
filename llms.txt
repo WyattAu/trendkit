@@ -1,0 +1,16 @@
+# trendkit
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [trendkit](https://docs.rs/trendkit): v?, 
+- [trendkit-core](https://docs.rs/trendkit-core): v?, 
+- [trendkit-profile](https://docs.rs/trendkit-profile): v?, 
+
+## Docs
+
+- [trendkit site](https://trendkit.wyattau.com/)
+- [Source](https://github.com/WyattAu/trendkit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
