@@ -14,3 +14,8 @@
 - [Source](https://github.com/WyattAu/trendkit)
 - [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
 - [Estate tools](https://tools.wyattau.com/)
+
+## Related estate sites
+
+- [bizkit](https://bizkit.wyattau.com/): same estate area, Business-trend crawler: SEC EDGAR M&A and funding signals, scored into an invest
+- [os-core](https://os-core.wyattau.com/): same estate area, Sovereign operating system, not derived from Unix; derived from OmniRust-templat
