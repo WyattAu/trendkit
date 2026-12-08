@@ -1,12 +1,12 @@
 # trendkit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Dev-trend crawler CLI: snapshot collectors, velocity report, personal ranking. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [trendkit](https://docs.rs/trendkit): v?, 
-- [trendkit-core](https://docs.rs/trendkit-core): v?, 
-- [trendkit-profile](https://docs.rs/trendkit-profile): v?, 
+- [trendkit](https://docs.rs/trendkit): v0.6.2, Dev-trend crawler CLI: snapshot collectors, velocity report, personal ranking
+- [trendkit-core](https://docs.rs/trendkit-core): v0.6.2, Trend sources and app layer for trendkit, on the signalkit engine
+- [trendkit-profile](https://docs.rs/trendkit-profile): v0.6.2, Personal relevance profile for trendkit: scan a GitHub user's repos, weight trends by overlap
 
 ## Docs
 
